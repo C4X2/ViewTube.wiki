@@ -16,6 +16,9 @@ On the beautification point I stumbled across some resource that are helpful for
 
 ***
 
+Also I thought I would mention that I completed my first branch creation, deletion and merge today (from the GitBash command line)!
+
+***
 
 [Useful stack overflow link](https://stackoverflow.com/questions/10066349/spring-display-image-on-jsp-file)
 

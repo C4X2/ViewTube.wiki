@@ -18,10 +18,13 @@ So to recap from yesterday here are a subset of tasks that I have identified tha
 * Update ViewTubeUser class 
     * Completed!
 * Build out search results
-    *TODO
+    * TODO
 * Build out store page
-    *TODO
+    * TODO
 * Build out video results page
-    *TODO
+    * TODO
 * Build/Design DB schema
-    *TODO
+    * TODO
+
+
+So going forward I think the most important thing is to spend time not on the coding elements but on actually fleshing out what I want the application to do and how it will perform. That being said, I think I will focus more on establish the database collections and documents in MongoDB, since that is where I see the most progress being made. Hopefully I will get a working sign in soon.

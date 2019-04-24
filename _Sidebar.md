@@ -21,3 +21,11 @@
 [Day 10](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-10)
 
 [Day 11]()
+
+[MongoDB](https://github.com/C4X2/ViewTube/wiki/MongoDB)
+
+[Terminology](https://github.com/C4X2/ViewTube/wiki/Terminology)
+
+[Tech Stack](https://github.com/C4X2/ViewTube/wiki/Tech-Stack)
+
+[Scrap](https://github.com/C4X2/ViewTube/wiki/Scrap)

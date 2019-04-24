@@ -1,4 +1,4 @@
-[Home]()
+[Home](https://github.com/C4X2/ViewTube/wiki)
 
 [Day 1](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-1)
 

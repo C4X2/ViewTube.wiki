@@ -20,7 +20,9 @@
 
 [Day 10](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-10)
 
-[Day 11]()
+[Day 11](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-11)
+
+[Day 12](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-12)
 
 [MongoDB](https://github.com/C4X2/ViewTube/wiki/MongoDB)
 

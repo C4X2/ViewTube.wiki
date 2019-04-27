@@ -1,0 +1,3 @@
+# Day 11
+
+I did not do a lot of actual coding today as I had finals to study for! The main thin I did today was clean up my working-tree in git so that machine specific files (like target, .settings, etc.) were not committed. Also I read up on how .gitignore string patterns operate so that I am able to ignore files. That's it! Slow working day, and I suspect that the following days will be very similar in nature because I will be either working towards my finals or actually working my real job!

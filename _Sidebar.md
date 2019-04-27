@@ -24,6 +24,8 @@
 
 [Day 12](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-12)
 
+[Day 13](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-13)
+
 [MongoDB](https://github.com/C4X2/ViewTube/wiki/MongoDB)
 
 [Terminology](https://github.com/C4X2/ViewTube/wiki/Terminology)

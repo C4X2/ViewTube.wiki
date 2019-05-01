@@ -30,6 +30,10 @@
 
 [Day 15/16](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-15-16)
 
+[Day 17](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-17)
+
+[Day 18](https://github.com/C4X2/ViewTube/wiki/Dev-Journal-Day-18)
+
 [MongoDB](https://github.com/C4X2/ViewTube/wiki/MongoDB)
 
 [Terminology](https://github.com/C4X2/ViewTube/wiki/Terminology)
